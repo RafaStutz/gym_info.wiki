@@ -51,6 +51,7 @@ The main design goal is: drop-in diagnostics for Classic Control Gymnasium envir
 
 - **[Instructions](Instructions)** – Installation, basic usage and running the examples.
 - **[Concepts](Concepts)** – Entropy definitions, discretization and what the metrics mean.
+- **[Pre-Development](Pre-Development)** - Goals, functional requirements, and non-functional requirements. 
 - **[Program](Program)** – How the code works internally (wrappers, collectors, metrics, plotting).
 - **[Structure](Structure)** – Repository layout and where to find things.
 - **[Use Cases](Use-Cases)** – Example scenarios of how to use `gym_info` in real RL projects.

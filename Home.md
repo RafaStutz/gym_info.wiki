@@ -11,9 +11,9 @@ This repository provides a lightweight toolkit to:
 - Discretize continuous observations and actions into bins.
 - Track visitation counts over an entire run or per episode.
 - Compute histogram-based entropies such as:
-  - State entropy \(H(S)\)
-  - Action entropy \(H(A)\)
-  - Conditional entropy \(H(A \mid S)\)
+  - State entropy H(S)
+  - Action entropy H(A)
+  - Conditional entropy H(A|S)
 - Produce simple tables and plots that help you reason about exploration, stochasticity and policy behavior.
 
 The main design goal is: drop-in diagnostics for Classic Control Gymnasium environments, with very little friction for RL practitioners.
@@ -36,7 +36,7 @@ The main design goal is: drop-in diagnostics for Classic Control Gymnasium envir
 - **Reporting helpers**  
   - `summary(env)` to build a high-level summary.  
   - `print_table(summary)` for a text table.  
-  - `plot_entropies(summary)` for a quick matplotlib figure.
+  - `plot_entropies(summary)` for a matplotlib figure.
 
 - **Discretization presets**  
   - Binning of observations and actions via presets (e.g. `classic_control` for CartPole, MountainCar, etc.).  
